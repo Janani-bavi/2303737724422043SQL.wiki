@@ -48,4 +48,17 @@ FROM student
 WHERE age > 18
 GROUP BY department;
 ![image](https://github.com/user-attachments/assets/e290bd24-0440-45a7-907d-0bab65100962)
+21.SELECT * FROM student WHERE name LIKE 'A%';
+![image](https://github.com/user-attachments/assets/fd65eabd-0354-4942-8e7c-171588d00dba)
+22.SELECT * FROM student WHERE city = 'Phoenix';
+![image](https://github.com/user-attachments/assets/56ab780f-3897-4d2a-a41e-20c51caf05ee)
+23.SELECT name, grade FROM student WHERE grade = 'A';
+![image](https://github.com/user-attachments/assets/02b455e7-4990-41b8-b2c7-69f718c6285b)
+24.SELECT name, age FROM student WHERE department = 'csbs' AND age > 18;
+![image](https://github.com/user-attachments/assets/448d687b-23c6-4944-bd3d-92670cd21d89)
+
+
+
+
+
 
