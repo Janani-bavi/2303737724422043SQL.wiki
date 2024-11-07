@@ -56,7 +56,8 @@ GROUP BY department;
 ![image](https://github.com/user-attachments/assets/02b455e7-4990-41b8-b2c7-69f718c6285b)
 24.SELECT name, age FROM student WHERE department = 'csbs' AND age > 18;
 ![image](https://github.com/user-attachments/assets/448d687b-23c6-4944-bd3d-92670cd21d89)
-
+25.UPDATE student SET grade = 'A' WHERE name = 'Bob';
+select *from student;
 
 
 
