@@ -58,6 +58,62 @@ GROUP BY department;
 ![image](https://github.com/user-attachments/assets/448d687b-23c6-4944-bd3d-92670cd21d89)
 25.UPDATE student SET grade = 'A' WHERE name = 'Bob';
 select *from student;
+![image](https://github.com/user-attachments/assets/e21d7c88-8d1c-48e3-ac21-8e467fd383f8)
+26.DELETE FROM student WHERE id = 2;
+SELECT * from student;
+![image](https://github.com/user-attachments/assets/640c6baf-9050-46dc-82d4-4401e37d12d4)
+27.SELECT * FROM student WHERE name LIKE '%an%';
+![image](https://github.com/user-attachments/assets/f8a26bb5-194c-453f-a22c-52191c2e18d5)
+28.SELECT grade, COUNT(*) AS grade_count FROM student GROUP BY grade;
+![image](https://github.com/user-attachments/assets/e81463b6-18e1-4ad4-9578-f7e1711757b9)
+29.SELECT name, age FROM student WHERE age > 18 ORDER BY age ASC;
+![image](https://github.com/user-attachments/assets/f1215b6d-d9a4-4f75-aa37-7c789671bed5)
+30.SELECT department, COUNT(*) AS department_count 
+FROM student 
+GROUP BY department 
+HAVING COUNT(*) > 1;
+![image](https://github.com/user-attachments/assets/9af104e7-0c7d-4fde-b1fc-1a9e5d2374c0)
+31.SELECT CONCAT(name, ' from ', city) AS name_city FROM student;
+![image](https://github.com/user-attachments/assets/a6a72aaa-6e97-47a1-ae2d-69974d9a4de0)
+32.SELECT name, LENGTH(name) AS name_length FROM student;
+![image](https://github.com/user-attachments/assets/443f9d71-f1f7-4ad2-b2b8-970b0c4e6200)
+33.SELECT SUBSTRING(name, 1, 3) AS name_part FROM student;
+![image](https://github.com/user-attachments/assets/877e6a6d-de09-44f4-b34d-6846f10e5565)
+34.SELECT TRIM(name) AS trimmed_name FROM student;
+![image](https://github.com/user-attachments/assets/7f53fe17-3ec6-4e5b-ac47-026948d9f977)
+35.SELECT REPLACE(name, 'a', '@') AS replaced_name FROM student;
+![image](https://github.com/user-attachments/assets/ce15a03b-1f19-477a-8349-166bcb2eabc3)
+36.SELECT INSTR(name, 'a') AS position_of_a FROM student;
+![image](https://github.com/user-attachments/assets/f24a61b1-b16c-4501-9345-0a98182c146d)
+37.SELECT REVERSE(name) AS reversed_name FROM student;
+![image](https://github.com/user-attachments/assets/bf163a76-ada1-43f5-b41a-060fa73b1b7d)
+38.SELECT Student.name, Courses.course_name
+FROM Student
+INNER JOIN Courses ON Student.id = Courses.course_id
+INNER JOIN courses ON Courses.course_id = Courses.course_id;
+![image](https://github.com/user-attachments/assets/ee388841-4a50-4b8f-9fb4-24ce20d21d84)
+39.SELECT student.name, courses.course_name
+FROM student
+LEFT JOIN student_courses ON student.id = student_courses.student_id
+LEFT JOIN courses ON student_courses.course_id = courses.course_id;
+![image](https://github.com/user-attachments/assets/796c8012-e265-49cc-8a60-acbae9f974fd)
+40.SELECT student.name, courses.course_name
+FROM student
+LEFT JOIN student_courses ON student.id = student_courses.student_id
+LEFT JOIN courses ON student_courses.course_id = courses.course_id
+UNION
+SELECT student.name, courses.course_name
+FROM student
+RIGHT JOIN student_courses ON student.id = student_courses.student_id
+RIGHT JOIN courses ON student_courses.course_id = courses.course_id;
+![image](https://github.com/user-attachments/assets/1cc171c3-8665-436d-b384-76a441df6983)
+41.SELECT s1.name AS student_name, s2.name AS friend_name
+FROM student s1
+JOIN friends f ON s1.id = f.student1_id
+JOIN student s2 ON f.student2_id = s2.id;
+![image](https://github.com/user-attachments/assets/0a65149d-5beb-4d38-9f4f-070d2345a417)
+
+
 
 
 
