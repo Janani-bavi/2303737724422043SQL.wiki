@@ -15,4 +15,4 @@
 ![IMG_20241107_174122](https://github.com/user-attachments/assets/8632307c-e04b-4c43-a477-74e3af36c808)
 6.SELECT age FROM student WHERE age>18;
 ![IMG_20241107_174457](https://github.com/user-attachments/assets/0fc51902-b114-4f0b-9572-b8f4f62fc43f)
-7.
+7.SELECT name,age FROM student WHERE age>18 AND department='csbs';
