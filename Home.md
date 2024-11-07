@@ -16,3 +16,36 @@
 6.SELECT age FROM student WHERE age>18;
 ![IMG_20241107_174457](https://github.com/user-attachments/assets/0fc51902-b114-4f0b-9572-b8f4f62fc43f)
 7.SELECT name,age FROM student WHERE age>18 AND department='csbs';
+![image](https://github.com/user-attachments/assets/4193ca26-7da8-4b42-b355-091a62c299ce)
+8. SELECT COUNT(*) AS total_students FROM student;
+![image](https://github.com/user-attachments/assets/360e1689-12c4-4c93-a0be-8cd4d20caa6c)
+9.SELECT AVG(age) AS average_age FROM student;
+![image](https://github.com/user-attachments/assets/d13c64ec-bb07-4b63-a2ad-2d0d07f4c6d6)
+10.SELECT MIN(age) AS youngest_age FROM student;
+![image](https://github.com/user-attachments/assets/2e922ac1-ca67-4bb6-9da6-d07a165b4d71)
+11.SELECT MAX(age) AS oldest_age FROM student;
+![image](https://github.com/user-attachments/assets/3a34869d-944d-4494-a211-649a2f9bb083)
+12.SELECT SUM(age) AS total_age FROM student;
+![image](https://github.com/user-attachments/assets/203d3de2-f5b9-48e7-abfb-4ed7b885e5bc)
+13.SELECT department, COUNT(*) AS department_count
+FROM student
+GROUP BY department;
+![image](https://github.com/user-attachments/assets/879b0c7c-2db2-4984-aeb5-11bea7c950d8)
+14.SELECT DISTINCT department FROM student;
+![image](https://github.com/user-attachments/assets/d97d0f9f-cb2d-477e-bde4-4d989c798993)
+15.SELECT UPPER(name) AS upper_name FROM student;
+![image](https://github.com/user-attachments/assets/ad518bd0-0cf2-4eb5-88d2-ff2267f017ae)
+16.SELECT LOWER(name) AS lower_name FROM student;
+![image](https://github.com/user-attachments/assets/5bd0747b-f806-4954-8341-ac0e9e9248c3)
+17.SELECT CONCAT(name, ' - ', department) AS name_department FROM student;
+![image](https://github.com/user-attachments/assets/fb57e45d-2a62-49b7-b392-d89780c06e23)
+18.SELECT ROUND(AVG(age), 1) AS rounded_avg_age FROM student;
+![image](https://github.com/user-attachments/assets/bc025ff6-8736-4e1f-adbd-1d0451b29f28)
+19.SELECT GETDATE() AS current_datetime;
+![image](https://github.com/user-attachments/assets/5b554012-6eb9-46b9-8aee-469441fd37b7)
+20.SELECT department, AVG(age) AS average_age
+FROM student
+WHERE age > 18
+GROUP BY department;
+![image](https://github.com/user-attachments/assets/e290bd24-0440-45a7-907d-0bab65100962)
+
